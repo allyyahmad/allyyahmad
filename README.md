@@ -13,7 +13,7 @@
 
 ## About me
 
-I'm an **Associate Software Engineer (AI/ML) at Triage AI** and a Data Science undergraduate at COMSATS University Islamabad.
+I'm an **AI/ML Engineer** and a Data Science graduate from COMSATS University Islamabad.
 
 I build multi-provider LLM applications, agentic workflows, graph-based retrieval, real-time voice AI and edge inference — connecting AI capabilities with reliable software systems.
 
