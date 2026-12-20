@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://allyyahmad.github.io/"><img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/aliahmad-ai/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn"></a>
   <a href="https://github.com/allyyahmad?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-142C46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my repositories"></a>
 </p>
